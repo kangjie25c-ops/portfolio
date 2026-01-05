@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Manipulation Challenge</title>
+  <style>
+    #box {
+      width: 200px;
+      height: 200px;
+      background-color: red;
+      transition: opacity 0.5s ease;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="heading">Challenge</h1>
+   <script>
+    let elements = document.getElementById("heading");
+     elements.textContent = "DOM Manipulation Challenge";
+  </script>
+
+  <p id="description">Use JavaScript to modify this webpage</p>
+
+  <script>
+    let  paragraph = document.getElementById("description");
+      paragraph.textContent = "Use JS to modify this webpage";
+  </script>
+
+  <div id="container">
+    <div id="box"></div>
+    <script>
+        let div = document.getElementById("box");
+     div.style.backgroundColor = "blue"
+    </script>
+
+    <script>
+    let btn = document.createElement("button");
+    btn.textContent = "Click Me";
+    let container = document.getElementById("container");
+   let description = document.getElementById("description");
+
+  container.appendChild(btn);
+
+  // 添加点击事件
+  btn.addEventListener("click", function () {
+    // 1. 修改 description 的文字
+    description.textContent =
+      "Congratulations! You completed the DOM Manipulation Challenge!";
+
+    // 2. 从 DOM 中移除按钮
+    btn.remove();
+  });
+</script>
+<script>
+  let box = document.getElementById("box");
+
+  // hover 改变透明度
+  box.addEventListener("mouseenter", function () {
+    box.style.opacity = "0.5";
+  });
+
+  box.addEventListener("mouseleave", function () {
+    box.style.opacity = "1";
+  });
+
+  // 点击移除 box
+  box.addEventListener("click", function () {
+    box.remove();
+  });
+</script>
+  </div>
+</body>
+</html>

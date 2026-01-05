@@ -1,0 +1,94 @@
+.Product {
+  text-align: center;
+  margin: 0;
+}
+body {
+  background-color: lightgrey;
+}
+.one {
+  background-color: white;
+  width: 350px;
+  height: 123vh;
+  margin: 0;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  margin-left: 20px;
+  padding:10px;
+}
+.one p {
+  margin: 5px;
+  margin-left: 25px;
+}
+
+.one h2 {
+  margin-left: 30px;
+}
+.one h3 {
+  margin: 10px;
+  margin-left: 27px;
+}
+.Header {
+  display: flex;
+  flex-direction: row;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+  margin-left: 10px;
+  flex-wrap: wrap;
+}
+.two {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin-left: 10px;
+
+}
+.two img {
+  border-radius: 10px 10px 0px 0px;
+  width: 320px;
+  margin-top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  width:400px;
+}
+.two h2 {
+  border-radius: 0px 0px 10px 10px;
+  width: auto;
+  text-align: justify;
+}
+.info {
+  background-color: white;
+  height: 250px;
+  border-radius: 0px 0px 10px 10px;
+  width: 400px;
+}
+.info h2 {
+  margin-left: 10px;
+}
+.info p {
+  margin-left: 10px;
+}
+.price {
+  color: rgb(177, 68, 68);
+  font-weight: bold;
+  font-size: 20px;
+}
+.Button {
+  color: white;
+  background-color: rgb(0, 179, 250);
+  border: none;
+  align-items: center;
+  margin-left: 25px;
+  width: 300px;
+  height: 35px;
+  border-radius: 5px;
+
+}
+.paragraph {
+  font-size: 17px;
+}   
